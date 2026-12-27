@@ -23,7 +23,7 @@ I build and integrate **Python and Django services, REST APIs and workflow autom
 | **[Real-Time Edge Computer Vision](https://github.com/abhishekmudiyala/edge-cv-raspberry-pi)** | Live face and multi-object recognition on a Raspberry Pi | MobileNet · TF Lite · OpenCV · Raspberry Pi |
 | **[Sign Language Recognition](https://github.com/abhishekmudiyala/sign-language-recognition)** | Webcam app that classifies ASL alphabet gestures live, ~86% accuracy | CNN · TensorFlow · OpenCV |
 | **[Quantum Card](https://github.com/abhishekmudiyala/quantum-card)** | NFC digital profile platform: tap a card, share a profile | React · FastAPI · SQL · Web NFC |
-| **[Flight Crash-Risk Prediction](https://github.com/abhishekmudiyala/flight-crash-risk-prediction)** | ML pipeline from data prep to inference behind an interactive frontend | scikit-learn · Pandas · Flask |
+| **[Flight Crash-Risk Prediction](https://github.com/abhishekmudiyala/flight-crash-risk-prediction)** | Academic team project, I built the frontend: ML pipeline from data prep to inference | scikit-learn · Pandas · Flask |
 | **[Portfolio website](https://abhishekmudiyala.github.io/abhishek.rm.github.io/)** | This portfolio, designed and built by me | HTML · CSS · JavaScript · Figma |
 
 ### 🧰 Tech
