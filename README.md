@@ -50,3 +50,4 @@ I build and integrate **Python and Django services, REST APIs and workflow autom
 - **B.Tech, Computer Science Engineering**, Parul University, India (2019–2023)
 
 <p align="center"><i>Let's build something solid.</i></p>
+
